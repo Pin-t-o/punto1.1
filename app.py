@@ -12,3 +12,5 @@ def root():
 def say_hello(name: str = "Mendez"):
     return {"message": f"Hola, {name}! Bienvenido a FastAPI en Lambda."}
 
+
+
